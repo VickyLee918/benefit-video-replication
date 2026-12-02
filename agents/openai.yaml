@@ -1,0 +1,6 @@
+interface:
+  display_name: "利益点视频复刻与产品裂变"
+  short_description: "分析三类利益点素材并复刻母版，按产品资产和价格机制进行裂变"
+  default_prompt: "使用 $benefit-video-replication 分析利益点素材，按已确认类型复刻母版或替换产品进行裂变，先提供首帧与提示词审核。"
+policy:
+  allow_implicit_invocation: true
